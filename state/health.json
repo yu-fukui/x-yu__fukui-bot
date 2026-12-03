@@ -1,10 +1,10 @@
 {
   "リポジトリ": "yu-fukui/x-yu__fukui-bot",
-  "作成時刻": "2026-12-02 18:12 JST",
-  "今日": "2026-12-02",
+  "作成時刻": "2026-12-03 22:37 JST",
+  "今日": "2026-12-03",
   "状態": "ok",
   "明日のキュー": {
-    "対象日": "2026-12-03",
+    "対象日": "2026-12-04",
     "本数": 0,
     "予定本数": 5,
     "足りない": 5,
@@ -32,10 +32,10 @@
       "ファイル": "balance-check.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-02 17:11 JST",
+        "時刻": "2026-12-03 21:49 JST",
         "結果": "skipped",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/x-yu__fukui-bot/actions/runs/46839059834"
+        "URL": "https://github.com/yu-fukui/x-yu__fukui-bot/actions/runs/47109361690"
       },
       "最後の成功": "2026-10-10 02:08 JST",
       "今日走ったか": true,
@@ -52,13 +52,13 @@
       "ファイル": "beauty-research.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 21:09 JST",
+        "時刻": "2026-12-03 03:27 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/x-yu__fukui-bot/actions/runs/46643331363"
+        "URL": "https://github.com/yu-fukui/x-yu__fukui-bot/actions/runs/46940428707"
       },
-      "最後の成功": "2026-12-01 21:09 JST",
-      "今日走ったか": false,
+      "最後の成功": "2026-12-03 03:27 JST",
+      "今日走ったか": true,
       "24時間の実行": 2,
       "24時間の失敗": 0,
       "判定": "成功"
@@ -75,7 +75,7 @@
       },
       "最後の成功": "2026-10-06 10:44 JST",
       "今日走ったか": false,
-      "24時間の実行": 1,
+      "24時間の実行": 0,
       "24時間の失敗": 0,
       "最後の失敗": {
         "時刻": "2026-11-03 11:52 JST",
@@ -108,12 +108,12 @@
       "ファイル": "health-snapshot.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-02 18:12 JST",
+        "時刻": "2026-12-03 22:37 JST",
         "結果": "in_progress",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/x-yu__fukui-bot/actions/runs/46848604001"
+        "URL": "https://github.com/yu-fukui/x-yu__fukui-bot/actions/runs/47117657046"
       },
-      "最後の成功": "2026-12-01 09:10 JST",
+      "最後の成功": "2026-12-02 18:12 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -204,12 +204,12 @@
       "ファイル": "product-score.yml",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-02 15:29 JST",
+        "時刻": "2026-12-03 19:56 JST",
         "結果": "success",
         "きっかけ": "schedule",
-        "URL": "https://github.com/yu-fukui/x-yu__fukui-bot/actions/runs/46825067788"
+        "URL": "https://github.com/yu-fukui/x-yu__fukui-bot/actions/runs/47091072849"
       },
-      "最後の成功": "2026-12-02 15:29 JST",
+      "最後の成功": "2026-12-03 19:56 JST",
       "今日走ったか": true,
       "24時間の実行": 1,
       "24時間の失敗": 0,
@@ -336,16 +336,25 @@
       "ファイル": "pages-build-deployment",
       "有効": true,
       "最後の実行": {
-        "時刻": "2026-12-01 21:09 JST",
-        "結果": "success",
+        "時刻": "2026-12-03 03:28 JST",
+        "結果": "failure",
         "きっかけ": "dynamic",
-        "URL": "https://github.com/yu-fukui/x-yu__fukui-bot/actions/runs/46643360135"
+        "URL": "https://github.com/yu-fukui/x-yu__fukui-bot/actions/runs/46940477199"
       },
-      "最後の成功": "2026-12-01 21:09 JST",
-      "今日走ったか": false,
+      "最後の成功": "2026-12-03 02:02 JST",
+      "今日走ったか": true,
       "24時間の実行": 2,
-      "24時間の失敗": 0,
-      "判定": "成功"
+      "24時間の失敗": 1,
+      "最後の失敗": {
+        "時刻": "2026-12-03 03:28 JST",
+        "URL": "https://github.com/yu-fukui/x-yu__fukui-bot/actions/runs/46940477199",
+        "理由": [
+          "build: Docker pull failed with exit code 1",
+          "build: Docker pull failed with exit code 1, back off 2.049 seconds before retry.",
+          "build: Docker pull failed with exit code 1, back off 5.402 seconds before retry."
+        ]
+      },
+      "判定": "失敗"
     }
   ]
 }
